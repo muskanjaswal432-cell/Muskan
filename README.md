@@ -19,7 +19,7 @@
 - Problem Solving
 
 ## 📫 Contact
-- Email: your-email@example.com
+- Email: muskanjaswal432@gmail.com
 
 ---
 ⭐ Thanks for visiting my GitHub profile!
